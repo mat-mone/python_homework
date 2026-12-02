@@ -4,6 +4,7 @@ from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.common.by import By
 from selenium.common.exceptions import NoSuchElementException
 
+import pandas as pd
 import csv
 
 driver = webdriver.Chrome(service=ChromeService(ChromeDriverManager().install()))
@@ -36,3 +37,9 @@ try:
 
 except NoSuchElementException:
     print("Top 10 list not found.")
+
+# create DataFrame
+owasp_df = pd.DataFrame(vulnerabilities)
+
+# write to csv
+owasp_df.to_csv("assignment8/owasp_top_10.csv", index=False)

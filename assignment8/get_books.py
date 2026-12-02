@@ -6,6 +6,11 @@ from selenium.webdriver.common.by import By
 import pandas as pd
 import json
 
+# Task 1: Check robots.txt to Ensure Policy Compliance
+# checked https://books.toscrape.com/robots.txt. and compared with https://durhamcounty.bibliocommons.com/robots.txt.
+
+# Task 2: Understanding HTML and the DOM for Books to Scrape
+
 # Task 3: Write a Program to Extract this Data
 
 # load Books to Scrape homepage
@@ -32,7 +37,7 @@ for article in articles:
 
     results.append({
         "Title": title,
-        "Price:": price,
+        "Price": price,
         "Rating": rating
     })
 
@@ -42,8 +47,17 @@ print(articles_df)
 
 # Task 4: Write out the Data
 
-# write DataFrame to csv, and write results list to Json within the same assignment8 folder
+# write DataFrame to csv
 articles_df.to_csv("assignment8/get_books.csv", index=False)
 
+# write results list to Json
 with open("assignment8/get_books.json", "w") as json_file:
     json.dump(results, json_file, indent=2)
+
+
+# Task 5: Ethical Web Scraping
+# see ethical_scraping.txt file
+
+
+# Task 6: Scraping Structured Data
+#see owasp_top_10.py file and challenges.txt file
