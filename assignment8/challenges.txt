@@ -1,0 +1,9 @@
+There were several challenges and time will fail me to properly document them. See below:
+
+1. The page providef "https://owasp.org/www-project-top-ten/" does not contain the top 10 vulnerabilities It contains a link to the actual top 10 vulnerabilities. I was not sure if it was possible to navigate from the page provided to the page that contains the actual 10, so I used the page that has the top 10 vulnerabilities directly.
+
+2. I used developer tools to inspect the HTML structure and identified the ordered list containing the vulneraility links. I was also able to see the anchor tags inside the list items which was needed to extract the titles and URLs.
+
+3. I added [1] to the XPATH code to reduce the possibility of error.
+
+4. I got an error at "for link in links" saying it was not iterable. I eventually noticed that "links" variable utilized find.element instead of find.elements. Once i added the missing "s", it was fixed. 

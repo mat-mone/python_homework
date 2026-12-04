@@ -1,0 +1,15 @@
+1. Which sections of the website are restricted for crawling?
+Wikipedia restricts internal pages (/w/), API pages (/api/), trap pages (/trap/), and special pages (/wiki/Special).
+It also blocks some discussion, administrative, spam, privacy, and copyright-related pages.
+
+
+2. Are there specific rules for certain user agents?
+Yes.
+Some user agents have special rules. Some bots are completely blocked.
+Some user agents are allowed to crawl certain areas
+Some user agents are allowed to crawl more slowly to reduce strain on the website's servers.
+
+
+3. Reflect on why websites use robots.txt and write 2-3 sentences explaining its purpose and how it promotes ethical scraping.
+Websites use robots.txt ot tell web crawlwrs which pages they can access and which pages they cannot access.
+It promotes ethical scraping by protecting server resources, respecting website policies, and helping to prevent misuse of website content.
